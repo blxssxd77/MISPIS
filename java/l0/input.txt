@@ -1,0 +1,15 @@
+Faculty of Computer Science
+Software Engineering
+Universitetskaya 1
+Ivan Petrov
+ivan.petrov@univ.edu
+Dean
+Anna Smirnova
+anna.smirnova@univ.edu
+Informatics
+AI Research
+120
+Sergey Kozlov
+sergey.kozlov@univ.edu
+Object-Oriented Design
+4
