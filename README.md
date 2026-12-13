@@ -3,7 +3,8 @@ MISPIS LAB10
 
 
 start.jpg - скриншот собранной диаграммы классов
-![Uploading image.png…]()
+<img width="1159" height="600" alt="image" src="https://github.com/user-attachments/assets/58a59acc-fd9b-4307-a685-28f75e910270" />
+
 
 final.jpg - скриншот собранной диаграммы классов из папки java с помощью метода Instant reverse в Visual Paradigm
 
