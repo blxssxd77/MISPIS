@@ -3,6 +3,8 @@ MISPIS LAB10
 
 
 start.jpg - скриншот собранной диаграммы классов
+![Uploading image.png…]()
+
 final.jpg - скриншот собранной диаграммы классов из папки java с помощью метода Instant reverse в Visual Paradigm
 
 sratr.vpp - собранная диаграмма классов
